@@ -4,8 +4,8 @@ read -rsp "Enter your GitHub PAT: " GH_TOKEN
 echo
 export GH_TOKEN
 
-ORG="digitalwitchdemo"
-REPO="ecommerce-final-project"
+ORG="ndukwekelechi866-ops"
+REPO="project_architecture_eks_terraform"
 
 # Get Organization ID
 ORG_RESPONSE=$(curl -fsSL \

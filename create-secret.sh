@@ -2,7 +2,7 @@
 # Creates every Secret the Astronomy Shop needs, in the right namespaces.
 # Secrets are never stored in Git. Run once, BEFORE the first Argo CD sync:
 #
-#   bash create-secrets.sh
+#    create-secrets.sh
 #
 # Safe to re-run: existing Secrets are left untouched (changing database
 # passwords after the first start would lock the apps out of PostgreSQL).
